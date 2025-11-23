@@ -1,0 +1,27 @@
+# Default values for helm-deep-deps-demo
+# This demonstrates which sub-charts are enabled
+
+postgresql:
+  enabled: true
+  auth:
+    enablePostgresUser: true
+
+redis:
+  enabled: true
+  architecture: replication
+
+ingress:
+  enabled: true
+
+monitoring:
+  enabled: true
+
+logging:
+  enabled: true
+
+kafka:
+  enabled: true
+
+certManager:
+  enabled: true
+
